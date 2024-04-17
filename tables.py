@@ -22,7 +22,7 @@ Name varchar(100) not null,
 Address varchar(100) not null,
 Phone_Number varchar(12) not null, 
 Insurance_ID varchar(30) not null,
-Attending_Physician_ID int unique
+Attending_Physician_ID int 
 );
 """
 
@@ -40,8 +40,8 @@ create_appointment_table = """
 create table Appointments(
 Appointment_ID int primary key unique,
 Patient_SSN varchar(11) unique,
-Prep_Nurse_ID int unique,
-Attending_Physician_ID int unique,
+Prep_Nurse_ID int,
+Attending_Physician_ID int,
 Start_Date_Time datetime,
 End_Date_Time datetime,
 Examination_Room int not null

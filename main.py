@@ -5,6 +5,7 @@ from mysql.connector import Error
 
 import create_database_query
 import tables
+import queries_to_populate_tables
 
 def create_server_connection(host_name, user_name, user_password, db_name):
     connection = None
@@ -44,9 +45,9 @@ def execute_query(connection, query):
 connection = create_server_connection("localhost", "root", "student", "Cape_Local_Medical_Center")
 
 
-execute_query(connection, tables.create_physician_table)
-execute_query(connection, tables.create_department_table)
-execute_query(connection, tables.create_patient_table)
-execute_query(connection, tables.create_nurse_table)
-execute_query(connection, tables.create_appointment_table)
-execute_query(connection, tables.create_procedure_table)
+execute_query(connection, queries_to_populate_tables.populate_physician_table)
+execute_query(connection, queries_to_populate_tables.populate_department_table)
+execute_query(connection, queries_to_populate_tables.populate_patient_table)
+execute_query(connection, queries_to_populate_tables.populate_nurse_table)
+execute_query(connection, queries_to_populate_tables.populate_appointment_table)
+execute_query(connection, queries_to_populate_tables.populate_procedure_table)
