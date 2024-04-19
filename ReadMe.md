@@ -23,7 +23,13 @@ Populated Data Tables with information
 Reading information from data tables in main.py
 # insert screenshot of data tables being read in main.py(all 4)
 
-Update the position & salary of your first employee to RVP(Regional Vice President) with a salary of 175000
+Update the cost of the last procedure to the price of $77,888
+# insert screenshot
+
+Update the second to last patient to have a phone number of 547-878-9922
+# insert screenshot
+
+Update the last appointment to take place in room 211
 # insert screenshot
 
 Delete the last vehicle in your coupe table to represent it being sold
