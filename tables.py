@@ -3,7 +3,7 @@ create table Physicians(
 Employee_ID int primary key unique,
 Name varchar(100) not null,
 Position varchar(100) not null,
-SSN varchar(11) unique
+SSN varchar(11)
 );
 """
 
@@ -11,7 +11,7 @@ create_department_table = """
 create table Departments(
 Department_ID varchar(10) primary key unique,
 Name varchar(70) not null,
-Department_Head_ID int unique
+Department_Head_ID int
 );
 """
 
@@ -32,14 +32,14 @@ Employee_ID int primary key unique,
 Name varchar(100) not null,
 Position varchar(40) not null,
 Registered boolean,
-SSN varchar(11) unique
+SSN varchar(11)
 );
 """
 
 create_appointment_table = """
 create table Appointments(
 Appointment_ID int primary key unique,
-Patient_SSN varchar(11) unique,
+Patient_SSN varchar(11),
 Prep_Nurse_ID int,
 Attending_Physician_ID int,
 Start_Date_Time datetime,

@@ -4,10 +4,11 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6cff4ea5-2214-45d1-abe2-a991cb3ef347" name="Changes" comment="Amended main.py module to populate tables. Error found in multiple tables. Dropped all tables to fix errors and create tables over again. repopulated tables with correct information. All errors debugged.">
-      <change afterPath="$PROJECT_DIR$/table_reading.py" afterDir="false" />
+    <list default="true" id="6cff4ea5-2214-45d1-abe2-a991cb3ef347" name="Changes" comment="Created module to read tables. Updated main.py module in order to read and display table on PyCharm.">
+      <change afterPath="$PROJECT_DIR$/table_updating.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tables.py" beforeDir="false" afterPath="$PROJECT_DIR$/tables.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -139,7 +140,15 @@
       <option name="project" value="LOCAL" />
       <updated>1713381718046</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="Created module to read tables. Updated main.py module in order to read and display table on PyCharm.">
+      <option name="closed" value="true" />
+      <created>1713535036257</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1713535036257</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -157,6 +166,7 @@
     <MESSAGE value="Created ReadMe.md file, main.py initial file, created database query, and tables for database. Updated main.py appropriately." />
     <MESSAGE value="Populated tables in &quot;tables.py&quot; module with appropriate information. Please note that this information is fictional but based on real places. Any connection to real people and/or events is purely coincidental." />
     <MESSAGE value="Amended main.py module to populate tables. Error found in multiple tables. Dropped all tables to fix errors and create tables over again. repopulated tables with correct information. All errors debugged." />
-    <option name="LAST_COMMIT_MESSAGE" value="Amended main.py module to populate tables. Error found in multiple tables. Dropped all tables to fix errors and create tables over again. repopulated tables with correct information. All errors debugged." />
+    <MESSAGE value="Created module to read tables. Updated main.py module in order to read and display table on PyCharm." />
+    <option name="LAST_COMMIT_MESSAGE" value="Created module to read tables. Updated main.py module in order to read and display table on PyCharm." />
   </component>
 </project>

@@ -7,6 +7,7 @@ import create_database_query
 import tables
 import queries_to_populate_tables
 import table_reading
+import table_updating
 
 def create_server_connection(host_name, user_name, user_password, db_name):
     connection = None
@@ -56,20 +57,13 @@ def read_query(connection, query):
 
 connection = create_server_connection("localhost", "root", "student", "Cape_Local_Medical_Center")
 
+execute_query(connection, table_updating.procedure_table_update)
+execute_query(connection, table_updating.patient_table_update)
+execute_query(connection, table_updating.appointment_table_update)
 
-physicians = read_query(connection, table_reading.display_physicians_table)
-for physician_data in physicians:
-    print(physician_data)
-print()
-
-departments = read_query(connection, table_reading.display_departments_table)
-for department_data in departments:
-    print(department_data)
-print()
-
-nurses = read_query(connection, table_reading.display_nurses_table)
-for nurse_data in nurses:
-    print(nurse_data)
+procedures = read_query(connection, table_reading.display_procedures_table)
+for procedure_data in procedures:
+    print(procedure_data)
 print()
 
 patients = read_query(connection, table_reading.display_patients_table)
@@ -80,9 +74,4 @@ print()
 appointments = read_query(connection, table_reading.display_appointments_table)
 for appointment_data in appointments:
     print(appointment_data)
-print()
-
-procedures = read_query(connection, table_reading.display_procedures_table)
-for procedure_data in procedures:
-    print(procedure_data)
 print()
