@@ -8,6 +8,7 @@ import tables
 import queries_to_populate_tables
 import table_reading
 import table_updating
+import table_delete
 
 def create_server_connection(host_name, user_name, user_password, db_name):
     connection = None
@@ -57,14 +58,11 @@ def read_query(connection, query):
 
 connection = create_server_connection("localhost", "root", "student", "Cape_Local_Medical_Center")
 
-execute_query(connection, table_updating.procedure_table_update)
 execute_query(connection, table_updating.patient_table_update)
 execute_query(connection, table_updating.appointment_table_update)
 
-procedures = read_query(connection, table_reading.display_procedures_table)
-for procedure_data in procedures:
-    print(procedure_data)
-print()
+execute_query(connection, table_delete.delete_patient)
+execute_query(connection, table_delete.delete_appointment)
 
 patients = read_query(connection, table_reading.display_patients_table)
 for patient_data in patients:

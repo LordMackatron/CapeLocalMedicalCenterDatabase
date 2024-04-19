@@ -32,5 +32,8 @@ Update the second to last patient to have a phone number of 547-878-9922
 Update the last appointment to take place in room 211
 # insert screenshot
 
-Delete the last vehicle in your coupe table to represent it being sold
+Delete the last patient in the Patients table
+# insert screenshot
+
+Remove the third appointment from the appointments table. There was a cancellation.
 # insert screenshot

@@ -4,7 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6cff4ea5-2214-45d1-abe2-a991cb3ef347" name="Changes" comment="Created module to update information in the tables. Amended main.py to read and execute updates made to the tables." />
+    <list default="true" id="6cff4ea5-2214-45d1-abe2-a991cb3ef347" name="Changes" comment="Made changes to ReadMe.md file to refect the updates made and calling for screenshots of those updates to be placed in GitHub">
+      <change afterPath="$PROJECT_DIR$/table_delete.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ReadMe.md" beforeDir="false" afterPath="$PROJECT_DIR$/ReadMe.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/main.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -151,7 +156,15 @@
       <option name="project" value="LOCAL" />
       <updated>1713538929430</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="Made changes to ReadMe.md file to refect the updates made and calling for screenshots of those updates to be placed in GitHub">
+      <option name="closed" value="true" />
+      <created>1713539423922</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1713539423922</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
@@ -171,6 +184,7 @@
     <MESSAGE value="Amended main.py module to populate tables. Error found in multiple tables. Dropped all tables to fix errors and create tables over again. repopulated tables with correct information. All errors debugged." />
     <MESSAGE value="Created module to read tables. Updated main.py module in order to read and display table on PyCharm." />
     <MESSAGE value="Created module to update information in the tables. Amended main.py to read and execute updates made to the tables." />
-    <option name="LAST_COMMIT_MESSAGE" value="Created module to update information in the tables. Amended main.py to read and execute updates made to the tables." />
+    <MESSAGE value="Made changes to ReadMe.md file to refect the updates made and calling for screenshots of those updates to be placed in GitHub" />
+    <option name="LAST_COMMIT_MESSAGE" value="Made changes to ReadMe.md file to refect the updates made and calling for screenshots of those updates to be placed in GitHub" />
   </component>
 </project>
